@@ -1,0 +1,90 @@
+/* small */
+@media screen and (min-width: 640px) {
+  .sm-100 {
+    width: 100%;
+  }
+  .sm-50 {
+    width: 50%;
+  }
+  .sm-30 {
+    width: 33.3%;
+  }
+  .sm-25 {
+    width: 25%;
+  }
+  .sm-20 {
+    width: 20%;
+  }
+}
+/* Medium */
+@media screen and (min-width: 768px) {
+  .md-100 {
+    width: 100%;
+  }
+  .md-50 {
+    width: 50%;
+  }
+  .md-30 {
+    width: 33.3%;
+  }
+  .md-25 {
+    width: 25%;
+  }
+  .md20 {
+    width: 20%;
+  }
+}
+/* Large */
+@media screen and (min-width: 1024px) {
+  .lg-100 {
+    width: 100%;
+  }
+  .lg-50 {
+    width: 50%;
+  }
+  .lg-30 {
+    width: 33.3%;
+  }
+  .lg-25 {
+    width: 25%;
+  }
+  .lg-20 {
+    width: 20%;
+  }
+}
+/* XLarge */
+@media screen and (min-width: 1280px) {
+  .xl-100 {
+    width: 100%;
+  }
+  .xl-50 {
+    width: 50%;
+  }
+  .xl-30 {
+    width: 33.3%;
+  }
+  .xl-25 {
+    width: 25%;
+  }
+  .xl-20 {
+    width: 20%;
+  }
+}
+/* XXLarge */
+@media screen and (min-width: 1536px) {
+  .xxl100 {
+    width: 100%;
+  }
+  .xxl50 {
+    width: 50%;
+  }
+  .xxl30 {
+    width: 33.3%;
+  }
+  .xxl25 {
+    width: 25%;
+  }
+  .xxl20 {
+    width: 20%;
+  }
+}
